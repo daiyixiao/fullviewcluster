@@ -1,0 +1,460 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "cluster-render",
+      "kind": "tool",
+      "version": "2.0.65",
+      "title": "Cluster renderer",
+      "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget",
+      "mguHmi": [
+        "ID7",
+        "ID8"
+      ],
+      "requires": {
+        "mgu-deploy": "0.4.0"
+      },
+      "uninstallable": true,
+      "texts": {
+        "ar": {
+          "title": "عارض لوحة العدادات",
+          "description": "يرسم طبقات جميع التطبيقات على لوحة العدادات وشاشة HUD، مع مشاركة خانات العرض وحصة رفع واحدة"
+        },
+        "cs": {
+          "title": "Renderer přístrojového štítu",
+          "description": "Kreslí vrstvy všech aplikací na přístrojový štít a HUD a sdílí přitom pozice na displeji a jeden společný rozpočet nahrávání"
+        },
+        "da": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle apps' lag på instrumentpanelet og HUD'en og deler visningspladserne og ét fælles uploadbudget"
+        },
+        "de": {
+          "title": "Kombi-Renderer",
+          "description": "Zeichnet die Ebenen aller Apps im Kombiinstrument und im HUD und teilt dabei die Anzeigeplätze und ein gemeinsames Upload-Budget auf"
+        },
+        "el": {
+          "title": "Μηχανή απόδοσης πίνακα οργάνων",
+          "description": "Σχεδιάζει τα επίπεδα όλων των εφαρμογών στον πίνακα οργάνων και στο HUD, μοιράζοντας τις θέσεις της οθόνης και ένα κοινό όριο μεταφόρτωσης"
+        },
+        "es-US": {
+          "title": "Renderizador del tablero",
+          "description": "Dibuja las capas de todas las apps en el tablero de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "es": {
+          "title": "Renderizador del cuadro",
+          "description": "Dibuja las capas de todas las apps en el cuadro de instrumentos y el HUD, compartiendo los espacios de pantalla y un único presupuesto de carga"
+        },
+        "fi": {
+          "title": "Mittariston piirtäjä",
+          "description": "Piirtää kaikkien sovellusten tasot mittaristoon ja HUD-näyttöön ja jakaa näyttöpaikat ja yhteisen latausbudjetin"
+        },
+        "fr-CA": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "fr": {
+          "title": "Rendu du combiné",
+          "description": "Dessine les calques de toutes les apps sur le combiné d'instruments et le HUD, en partageant les emplacements d'affichage et un budget de transfert commun"
+        },
+        "he": {
+          "title": "מנוע התצוגה של לוח המחוונים",
+          "description": "מצייר את השכבות של כל האפליקציות בלוח המחוונים וב-HUD, תוך שיתוף משבצות התצוגה ומכסת העלאה אחת"
+        },
+        "hu": {
+          "title": "Műszerfal-megjelenítő",
+          "description": "Minden alkalmazás rétegeit megjeleníti a műszerfalon és a HUD-on, közösen használva a megjelenítési helyeket és egyetlen feltöltési keretet"
+        },
+        "id": {
+          "title": "Perender panel instrumen",
+          "description": "Menggambar lapisan setiap aplikasi di panel instrumen dan HUD, berbagi slot layar dan satu kuota unggahan"
+        },
+        "it": {
+          "title": "Renderer del quadro",
+          "description": "Disegna i livelli di tutte le app sul quadro strumenti e sull'HUD, condividendo gli slot di visualizzazione e un unico budget di trasferimento"
+        },
+        "ja": {
+          "title": "メーターレンダラー",
+          "description": "すべてのアプリのレイヤーをメーターとHUDに描画し、表示スロットと共通のアップロード枠を共有します"
+        },
+        "ko": {
+          "title": "계기판 렌더러",
+          "description": "모든 앱의 레이어를 계기판과 HUD에 그리며, 디스플레이 슬롯과 하나의 업로드 예산을 공유합니다"
+        },
+        "nb": {
+          "title": "Instrumentpanel-renderer",
+          "description": "Tegner alle appers lag i instrumentpanelet og på HUD-en og deler visningsplassene og ett felles opplastingsbudsjett"
+        },
+        "nl": {
+          "title": "Instrumentpaneel-renderer",
+          "description": "Tekent de lagen van alle apps op het instrumentpaneel en de HUD en verdeelt de weergaveplaatsen en één gedeeld uploadbudget"
+        },
+        "pl": {
+          "title": "Renderer zestawu wskaźników",
+          "description": "Rysuje warstwy wszystkich aplikacji na zestawie wskaźników i wyświetlaczu HUD, dzieląc miejsca na ekranie i jeden wspólny budżet przesyłania"
+        },
+        "pt-BR": {
+          "title": "Renderizador do painel",
+          "description": "Desenha as camadas de todos os apps no painel de instrumentos e no HUD, compartilhando as posições da tela e um único orçamento de envio"
+        },
+        "pt": {
+          "title": "Renderizador do quadrante",
+          "description": "Desenha as camadas de todas as apps no quadrante de instrumentos e no HUD, partilhando as posições do ecrã e um único orçamento de carregamento"
+        },
+        "ro": {
+          "title": "Randare bord",
+          "description": "Desenează straturile tuturor aplicațiilor pe bordul digital și pe HUD, împărțind pozițiile de afișare și un singur buget de transfer"
+        },
+        "ru": {
+          "title": "Рендерер приборной панели",
+          "description": "Отрисовывает слои всех приложений на приборной панели и HUD, распределяя места на экране и общий лимит загрузки"
+        },
+        "sk": {
+          "title": "Vykresľovanie prístrojovej dosky",
+          "description": "Vykresľuje vrstvy všetkých aplikácií na prístrojovej doske a HUD, so spoločnými zobrazovacími pozíciami a jedným spoločným limitom prenosu"
+        },
+        "sl": {
+          "title": "Izris na armaturi",
+          "description": "Izriše plasti vseh aplikacij na armaturni plošči in HUD ter si deli mesta prikaza in en skupni proračun prenosa"
+        },
+        "sv": {
+          "title": "Kombiinstrumentets renderare",
+          "description": "Ritar alla appars lager i kombiinstrumentet och på HUD:en och delar på visningsplatserna och en gemensam uppladdningsbudget"
+        },
+        "th": {
+          "title": "ตัวเรนเดอร์หน้าปัด",
+          "description": "วาดเลเยอร์ของทุกแอปบนหน้าปัดและ HUD โดยใช้ช่องแสดงผลและโควตาการอัปโหลดร่วมกัน"
+        },
+        "tr": {
+          "title": "Gösterge oluşturucu",
+          "description": "Tüm uygulamaların katmanlarını gösterge panelinde ve HUD'da çizer; ekran yuvalarını ve tek bir aktarım bütçesini paylaşır"
+        },
+        "uk": {
+          "title": "Рендерер панелі приладів",
+          "description": "Відображає шари всіх програм на панелі приладів і HUD, розподіляючи місця на екрані та спільний ліміт завантаження"
+        },
+        "vi": {
+          "title": "Trình hiển thị bảng đồng hồ",
+          "description": "Vẽ các lớp của mọi ứng dụng trên bảng đồng hồ và HUD, dùng chung các vị trí hiển thị và một hạn mức tải lên"
+        },
+        "zh-CN": {
+          "title": "仪表盘渲染器",
+          "description": "在仪表盘和 HUD 上绘制所有应用的图层，共享显示槽位和同一上传额度"
+        },
+        "zh-TW": {
+          "title": "儀表板繪製器",
+          "description": "在儀表板與 HUD 上繪製所有應用程式的圖層，共用顯示欄位與同一份上傳額度"
+        }
+      },
+      "artifact": {
+        "name": "cluster-render@2.0.65.tgz",
+        "sha256": "eab2e0ee7d1d5f47527402fea97dc91b47fc482360e3220477772ad9593f6062",
+        "size": 9927995,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/cluster-render@2.0.65.tgz"
+      }
+    },
+    {
+      "id": "waze-on-cluster",
+      "kind": "tool",
+      "version": "2.0.65",
+      "title": "Waze on cluster",
+      "description": "Runs the full-view instrument cluster map, OEM turn/lane/trip cards, speed readout, and right-dial BC widget.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-deploy": "0.7.17",
+        "cluster-render": "2.0.65"
+      },
+      "uninstallable": true,
+      "texts": {
+        "ar": {
+          "title": "Waze على لوحة العدادات",
+          "description": "يشغّل خريطة Waze على لوحة العدادات في الخلفية. يُثبَّت مع تطبيق Waze على لوحة العدادات، ومنه تتحكم به."
+        },
+        "cs": {
+          "title": "Waze na přístrojovém štítu",
+          "description": "Na pozadí spouští mapu aplikace Waze na přístrojovém štítu. Instaluje se s aplikací Waze na přístrojovém štítu, ve které ho ovládáte."
+        },
+        "da": {
+          "title": "Waze i instrumentpanelet",
+          "description": "Kører kortet til Waze i instrumentpanelet i baggrunden. Det installeres sammen med appen Waze i instrumentpanelet, som du styrer det fra."
+        },
+        "de": {
+          "title": "Waze im Kombiinstrument",
+          "description": "Betreibt die Karte von Waze im Kombiinstrument im Hintergrund. Wird mit der App Waze im Kombiinstrument installiert, über die Sie es steuern."
+        },
+        "el": {
+          "title": "Waze στα όργανα",
+          "description": "Εκτελεί στο παρασκήνιο τον χάρτη του Waze στα όργανα. Εγκαθίσταται μαζί με την εφαρμογή Waze στα όργανα, από την οποία το ελέγχετε."
+        },
+        "es-US": {
+          "title": "Waze en el tablero",
+          "description": "Ejecuta en segundo plano el mapa de Waze en el tablero. Se instala con la aplicación Waze en el tablero, desde la que lo controlas."
+        },
+        "es": {
+          "title": "Waze en el cuadro",
+          "description": "Ejecuta en segundo plano el mapa de Waze en el cuadro. Se instala con la app Waze en el cuadro, desde la que lo controlas."
+        },
+        "fi": {
+          "title": "Waze mittaristossa",
+          "description": "Ajaa Waze mittaristossa -kartan taustalla. Asentuu Waze mittaristossa -sovelluksen mukana, ja sitä ohjataan sovelluksesta."
+        },
+        "fr-CA": {
+          "title": "Waze au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte de Waze au combiné. Installé avec l'application Waze au combiné, depuis laquelle vous le contrôlez."
+        },
+        "fr": {
+          "title": "Waze au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte de Waze au combiné. Installé avec l'app Waze au combiné, depuis laquelle vous le contrôlez."
+        },
+        "he": {
+          "title": "Waze בלוח המחוונים",
+          "description": "מפעיל ברקע את המפה של Waze בלוח המחוונים. מותקן יחד עם האפליקציה Waze בלוח המחוונים, שממנה שולטים בו."
+        },
+        "hu": {
+          "title": "Waze a műszerfalon",
+          "description": "A háttérben futtatja a Waze a műszerfalon térképét. A Waze a műszerfalon alkalmazással együtt települ, abból vezérelhető."
+        },
+        "id": {
+          "title": "Waze di panel instrumen",
+          "description": "Menjalankan peta Waze di panel instrumen di latar belakang. Terpasang bersama aplikasi Waze di panel instrumen, tempat Anda mengendalikannya."
+        },
+        "it": {
+          "title": "Waze sul quadro",
+          "description": "Esegue in background la mappa di Waze sul quadro. Si installa con l'app Waze sul quadro, da cui lo controlli."
+        },
+        "ja": {
+          "title": "Waze メーター表示",
+          "description": "Waze メーター表示の地図をバックグラウンドで動かします。Waze メーター表示アプリと一緒にインストールされ、アプリから操作します。"
+        },
+        "ko": {
+          "title": "Waze 계기판 표시",
+          "description": "Waze 계기판 표시의 지도를 백그라운드에서 실행합니다. Waze 계기판 표시 앱과 함께 설치되며, 앱에서 제어합니다."
+        },
+        "nb": {
+          "title": "Waze i instrumentpanelet",
+          "description": "Kjører kartet til Waze i instrumentpanelet i bakgrunnen. Installeres sammen med appen Waze i instrumentpanelet, som du styrer det fra."
+        },
+        "nl": {
+          "title": "Waze in instrumentpaneel",
+          "description": "Laat de kaart van Waze in instrumentpaneel op de achtergrond draaien. Wordt geïnstalleerd met de app Waze in instrumentpaneel, waarmee je het bedient."
+        },
+        "pl": {
+          "title": "Waze na zegarach",
+          "description": "Obsługuje w tle mapę aplikacji Waze na zegarach. Instaluje się razem z aplikacją Waze na zegarach, z której nim sterujesz."
+        },
+        "pt-BR": {
+          "title": "Waze no painel",
+          "description": "Executa em segundo plano o mapa do Waze no painel. É instalado com o app Waze no painel, de onde você o controla."
+        },
+        "pt": {
+          "title": "Waze no quadrante",
+          "description": "Executa em segundo plano o mapa do Waze no quadrante. É instalado com a app Waze no quadrante, a partir da qual o controla."
+        },
+        "ro": {
+          "title": "Waze pe bord",
+          "description": "Rulează în fundal harta Waze pe bord. Se instalează odată cu aplicația Waze pe bord, din care îl controlați."
+        },
+        "ru": {
+          "title": "Waze на приборах",
+          "description": "Работает в фоне и выводит карту Waze на приборах. Устанавливается вместе с приложением Waze на приборах, через которое им и управляют."
+        },
+        "sk": {
+          "title": "Waze na prístrojovke",
+          "description": "Na pozadí spúšťa mapu aplikácie Waze na prístrojovke. Inštaluje sa s aplikáciou Waze na prístrojovke, v ktorej ho ovládate."
+        },
+        "sl": {
+          "title": "Waze na armaturi",
+          "description": "V ozadju poganja zemljevid Waze na armaturi. Namesti se skupaj z aplikacijo Waze na armaturi, v kateri ga upravljate."
+        },
+        "sv": {
+          "title": "Waze i kombiinstrumentet",
+          "description": "Kör kartan för Waze i kombiinstrumentet i bakgrunden. Installeras med appen Waze i kombiinstrumentet, som du styr den från."
+        },
+        "th": {
+          "title": "Waze บนหน้าปัด",
+          "description": "ทำงานเบื้องหลังเพื่อแสดงแผนที่ของ Waze บนหน้าปัด ติดตั้งมาพร้อมแอป Waze บนหน้าปัด ซึ่งใช้ควบคุมการทำงาน"
+        },
+        "tr": {
+          "title": "Waze göstergede",
+          "description": "Waze göstergede haritasını arka planda çalıştırır. Waze göstergede uygulamasıyla birlikte kurulur ve o uygulamadan kontrol edilir."
+        },
+        "uk": {
+          "title": "Waze на приладах",
+          "description": "Працює у фоні й виводить карту Waze на приладах. Встановлюється разом із застосунком Waze на приладах, через який ним і керують."
+        },
+        "vi": {
+          "title": "Waze trên bảng đồng hồ",
+          "description": "Chạy bản đồ của Waze trên bảng đồng hồ ở chế độ nền. Được cài cùng ứng dụng Waze trên bảng đồng hồ, nơi bạn điều khiển nó."
+        },
+        "zh-CN": {
+          "title": "仪表盘显示",
+          "description": "在仪表盘上显示 CarPlay 或 Android Auto 地图：root 辅助程序在各自支持的情况下应用可还原的 carplay 和 aapd 补丁，开机即运行的采集程序解码地图的 H.264，并在有视频流时通过仪表盘渲染器绘制"
+        },
+        "zh-TW": {
+          "title": "Waze 儀表板顯示",
+          "description": "在背景執行 Waze 儀表板顯示的地圖。隨 Waze 儀表板顯示 App 一起安裝，並在 App 中控制。"
+        }
+      },
+      "artifact": {
+        "name": "waze-on-cluster@2.0.65.tgz",
+        "sha256": "86c63f662d7948ec67799e74b78de7fc25c945ceef6866ed0451adb50ab9c461",
+        "size": 3975557,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/waze-on-cluster@2.0.65.tgz"
+      }
+    },
+    {
+      "id": "robertn_waze_cluster",
+      "kind": "app",
+      "build": "unit",
+      "version": "2.0.65",
+      "title": "Waze on cluster",
+      "description": "Head-unit control app for FullView instrument cluster map, standard view, HUD cards, and card layout offsets.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "waze-on-cluster": "2.0.65"
+      },
+      "uninstallable": true,
+      "icon": "robertn_waze_cluster.png",
+      "iconSha256": "d12bfc8fdbf591b938ba602c802f2829673345fca665e03cb629cd22daf9d087",
+      "texts": {
+        "ar": {
+          "title": "Waze على لوحة العدادات",
+          "description": "يعرض خريطة CarPlay أو Android Auto على لوحة العدادات، وعلى HUD إذا اخترت ذلك. في السيارات المدعومة يعمل تلقائيًا بعد تثبيته وإعادة تشغيل الوحدة الرئيسية."
+        },
+        "cs": {
+          "title": "Waze na přístrojovém štítu",
+          "description": "Zobrazí mapu CarPlay nebo Android Auto na přístrojovém štítu a podle volby i na HUD. U podporovaných vozů se zapne sám po instalaci a restartu hlavní jednotky."
+        },
+        "da": {
+          "title": "Waze i instrumentpanelet",
+          "description": "Viser CarPlay- eller Android Auto-kortet i instrumentpanelet og, hvis du vælger det, på HUD. På understøttede biler slår det sig selv til, når du har installeret det og genstartet hovedenheden."
+        },
+        "de": {
+          "title": "Waze im Kombiinstrument",
+          "description": "Zeigt die CarPlay- oder Android-Auto-Karte im Kombiinstrument und auf Wunsch im HUD. Bei unterstützten Fahrzeugen schaltet sie sich nach der Installation und einem Neustart der Headunit von selbst ein."
+        },
+        "el": {
+          "title": "Waze στα όργανα",
+          "description": "Εμφανίζει τον χάρτη του CarPlay ή του Android Auto στα όργανα και, αν το επιλέξετε, στο HUD. Στα υποστηριζόμενα αυτοκίνητα ενεργοποιείται μόνο του μετά την εγκατάσταση και την επανεκκίνηση της μονάδας."
+        },
+        "es-US": {
+          "title": "Waze en el tablero",
+          "description": "Muestra el mapa de CarPlay o Android Auto en el tablero de instrumentos y, si lo eliges, en el HUD. En los autos compatibles se activa solo después de instalarlo y reiniciar la unidad principal."
+        },
+        "es": {
+          "title": "Waze en el cuadro",
+          "description": "Muestra el mapa de CarPlay o Android Auto en el cuadro de instrumentos y, si lo eliges, en el HUD. En los coches compatibles se activa solo tras instalarlo y reiniciar la unidad principal."
+        },
+        "fi": {
+          "title": "Waze mittaristossa",
+          "description": "Näyttää CarPlayn tai Android Auton kartan mittaristossa ja halutessasi HUD-näytössä. Tuetuissa autoissa se kytkeytyy päälle itsestään asennuksen ja pääyksikön uudelleenkäynnistyksen jälkeen."
+        },
+        "fr-CA": {
+          "title": "Waze au combiné",
+          "description": "Affiche la carte CarPlay ou Android Auto sur le combiné d'instruments et, si vous le souhaitez, sur le HUD. Sur les véhicules pris en charge, elle s'active d'elle-même après l'installation et un redémarrage du système."
+        },
+        "fr": {
+          "title": "Waze au combiné",
+          "description": "Affiche la carte CarPlay ou Android Auto sur le combiné d'instruments et, si vous le souhaitez, sur le HUD. Sur les véhicules pris en charge, elle s'active d'elle-même après l'installation et un redémarrage du système."
+        },
+        "he": {
+          "title": "Waze בלוח המחוונים",
+          "description": "מציג את המפה של CarPlay או Android Auto בלוח המחוונים, וב-HUD אם תבחרו. ברכבים נתמכים היא מופעלת מעצמה לאחר ההתקנה והפעלה מחדש של המערכת."
+        },
+        "hu": {
+          "title": "Waze a műszerfalon",
+          "description": "Megjeleníti a CarPlay vagy Android Auto térképet a műszerfalon, és ha kéri, a HUD-on is. Támogatott autókon a telepítés és a fejegység újraindítása után magától bekapcsol."
+        },
+        "id": {
+          "title": "Waze di panel instrumen",
+          "description": "Menampilkan peta CarPlay atau Android Auto di panel instrumen, dan di HUD jika Anda memilihnya. Pada mobil yang didukung, peta aktif dengan sendirinya setelah dipasang dan head unit dimulai ulang."
+        },
+        "it": {
+          "title": "Waze sul quadro",
+          "description": "Mostra la mappa di CarPlay o Android Auto sul quadro strumenti e, se vuoi, sull'HUD. Sulle auto supportate si attiva da sola dopo l'installazione e il riavvio del sistema."
+        },
+        "ja": {
+          "title": "Waze メーター表示",
+          "description": "CarPlay または Android Auto の地図をメーターに表示します。選べば HUD にも表示します。対応車両では、インストールしてヘッドユニットを再起動すると自動でオンになります。"
+        },
+        "ko": {
+          "title": "Waze 계기판 표시",
+          "description": "CarPlay 또는 Android Auto 지도를 계기판에 표시하고, 선택하면 HUD에도 표시합니다. 지원되는 차량에서는 설치 후 헤드 유닛을 재시작하면 자동으로 켜집니다."
+        },
+        "nb": {
+          "title": "Waze i instrumentpanelet",
+          "description": "Viser CarPlay- eller Android Auto-kartet i instrumentpanelet og, om du vil, på HUD. På støttede biler slår det seg på av seg selv etter installering og omstart av hovedenheten."
+        },
+        "nl": {
+          "title": "Waze in instrumentpaneel",
+          "description": "Toont de CarPlay- of Android Auto-kaart in het instrumentpaneel en, als je dat kiest, op de HUD. Op ondersteunde auto's gaat hij vanzelf aan na de installatie en een herstart van de headunit."
+        },
+        "pl": {
+          "title": "Waze na zegarach",
+          "description": "Wyświetla mapę CarPlay lub Android Auto na zegarach, a jeśli wybierzesz, także na HUD. W obsługiwanych autach włącza się sama po instalacji i ponownym uruchomieniu jednostki głównej."
+        },
+        "pt-BR": {
+          "title": "Waze no painel",
+          "description": "Mostra o mapa do CarPlay ou do Android Auto no painel de instrumentos e, se você quiser, no HUD. Em carros compatíveis, liga sozinho depois de instalar e reiniciar a unidade principal."
+        },
+        "pt": {
+          "title": "Waze no quadrante",
+          "description": "Mostra o mapa do CarPlay ou do Android Auto no quadrante e, se quiser, no HUD. Em carros compatíveis, liga-se sozinho depois de o instalar e reiniciar a unidade principal."
+        },
+        "ro": {
+          "title": "Waze pe bord",
+          "description": "Afișează harta CarPlay sau Android Auto pe bord și, dacă alegeți, pe HUD. Pe mașinile compatibile pornește singură după instalare și repornirea unității."
+        },
+        "ru": {
+          "title": "Waze на приборах",
+          "description": "Показывает карту CarPlay или Android Auto на приборной панели, а по желанию — на HUD. На поддерживаемых автомобилях включается сама после установки и перезапуска головного устройства."
+        },
+        "sk": {
+          "title": "Waze na prístrojovke",
+          "description": "Zobrazí mapu CarPlay alebo Android Auto na prístrojovom paneli a podľa voľby aj na HUD. Na podporovaných autách sa zapne sám po inštalácii a reštarte jednotky."
+        },
+        "sl": {
+          "title": "Waze na armaturi",
+          "description": "Prikaže zemljevid CarPlay ali Android Auto na armaturi in po želji na HUD. Na podprtih avtomobilih se vklopi sam po namestitvi in ponovnem zagonu enote."
+        },
+        "sv": {
+          "title": "Waze i kombiinstrumentet",
+          "description": "Visar CarPlay- eller Android Auto-kartan i kombiinstrumentet och, om du vill, på HUD. På bilar som stöds slås den på av sig själv efter installationen och en omstart av huvudenheten."
+        },
+        "th": {
+          "title": "Waze บนหน้าปัด",
+          "description": "แสดงแผนที่ CarPlay หรือ Android Auto บนหน้าปัด และบน HUD หากคุณเลือก ในรถที่รองรับ จะเปิดใช้งานเองหลังติดตั้งและรีสตาร์ทเฮดยูนิต"
+        },
+        "tr": {
+          "title": "Waze göstergede",
+          "description": "CarPlay veya Android Auto haritasını göstergede, isterseniz HUD'da da gösterir. Desteklenen araçlarda kurulumdan ve ana ünitenin yeniden başlatılmasından sonra kendiliğinden açılır."
+        },
+        "uk": {
+          "title": "Waze на приладах",
+          "description": "Показує карту CarPlay або Android Auto на приладовій панелі, а за бажанням — на HUD. На підтримуваних автомобілях вмикається сама після встановлення та перезапуску головного пристрою."
+        },
+        "vi": {
+          "title": "Waze trên bảng đồng hồ",
+          "description": "Hiển thị bản đồ CarPlay hoặc Android Auto trên bảng đồng hồ, và trên HUD nếu bạn chọn. Trên xe được hỗ trợ, tự bật sau khi cài đặt và khởi động lại hệ thống."
+        },
+        "zh-CN": {
+          "title": "仪表盘显示",
+          "description": "将 CarPlay 的 Waze 地图显示在仪表盘上：在 HMI 中启用补丁，地图即跟随 CarPlay"
+        },
+        "zh-TW": {
+          "title": "Waze 儀表板顯示",
+          "description": "在儀表板上顯示 CarPlay 或 Android Auto 地圖，也可選擇顯示在 HUD 上。在支援的車輛上，安裝並重新啟動主機後自動開啟。"
+        }
+      },
+      "artifact": {
+        "name": "robertn_waze_cluster@2.0.65.tgz",
+        "sha256": "68e2a46a07063d08732a7f43b10584553fc362175241f94fe4cd393fa04b4e9b",
+        "size": 108619,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/robertn_waze_cluster@2.0.65.tgz"
+      }
+    }
+  ]
+}
