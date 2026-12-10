@@ -1,4 +1,4 @@
-# FullView Cluster MGU Store Catalog (v2.0.70)
+# FullView Cluster MGU Store Catalog (v2.0.71)
 
 ## MGU 商店线上更新地址
 
@@ -6,22 +6,29 @@
 https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/catalog.json
 ```
 
-## 包含组件（v2.0.70）
+## 包含组件（v2.0.71）
 
-- `cluster-render@2.0.70.tgz`（tool）
-- `waze-on-cluster@2.0.70.tgz`（tool）
-- `robertn_waze_cluster@2.0.70.tgz`（app, `build: unit`）
+- `cluster-render@2.0.71.tgz`（tool）
+- `waze-on-cluster@2.0.71.tgz`（tool）
+- `robertn_waze_cluster@2.0.71.tgz`（app, `build: unit`）
 - `robertn_waze_cluster.png`（app icon）
 - `catalog.json`（MGU Store schema 2）
 
-## 本版内容（2.0.70）
+## 本版内容（2.0.71）
 
-`waze-on-cluster`：profile 的 `src_crop` 现在可以声明「这段就是地图画面」
-（`crop_output = 1`），解码器只转换并上传可见带 —— 1632x608 而不是 1632x720，
-上传字节与 change 扫描都降到 84 %，面板上的画面完全不变（轮廓在 y=32 以上、y=640
-以下本来 alpha 就是 0），HUD 的缩放比与横向视野也不变。ID7.conf 已按这套几何出厂：
-`safe_rect` / `map_rect` = 144,32,1632,608，`src_crop` = 1632x720:0,32,1632,608，
-轮廓改用 quad 局部像素重定基，HUD 两张卡的位置在注释里写成了实际 rect。
+**2.0.70 在车上完全没生效的原因找到了**：出厂 `waze-on-cluster.conf` 里还留着
+Android Auto 的 `src_crop = 1280x720:0,0,1280,564`。`src_crop` 的解析顺序是
+「conf 先、profile 只在 conf 为空时」——这条对 CarPlay 的 1632x720 画面根本
+不适用，却把 profile 的 `1632x720:0,32,1632,608` 挡住了，`crop_output` 永远不会
+成立，于是仍然整帧上传，和 2.0.69 一模一样，日志里只有一行
+`crop_output is set but the crop in use does not name a 1632x720 picture`。
 
-`cluster-render` / `robertn_waze_cluster`：二进制与 2.0.69 相同，只随版本号一起走，
-让一次部署装的三个包同名（`car_deploy.py` 的 ARTIFACTS、`_installer_build.py`）。
+现在 conf 里这一项留空，由 profile 决定；Android Auto 的裁切仍由 patchd 写进
+`aa-crop.env`（`WOC_SRC_CROP=-s src_crop=...`）在命令行传入，`-s` 优先于本文件。
+警告也改成把「实际生效的 crop」和「profile 的 crop」都打出来，下次不用再猜。
+
+实车已验证：
+`waze: the map picture is the crop 1632x608 at 0,32 of the 1632x720 frame: 608 of 720 rows go up`，
+面板 quad 仍是 1632x608 at 144,32。
+
+`cluster-render` / `robertn_waze_cluster`：二进制不变，只随版本号走。

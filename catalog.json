@@ -4,7 +4,7 @@
     {
       "id": "cluster-render",
       "kind": "tool",
-      "version": "2.0.70",
+      "version": "2.0.71",
       "title": "Cluster renderer",
       "description": "Draws every app's layers on the instrument cluster and the HUD, sharing the display slots and one upload budget",
       "mguHmi": [
@@ -146,16 +146,16 @@
         }
       },
       "artifact": {
-        "name": "cluster-render@2.0.70.tgz",
-        "sha256": "4769f1512c775f4bdf5fce45398b162d852b566459b317d098f2cb4604605138",
-        "size": 9928008,
-        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/cluster-render@2.0.70.tgz"
+        "name": "cluster-render@2.0.71.tgz",
+        "sha256": "9b0590b4b35f4838ee56922d2b7cd617e221a9edaf8b758cf48bef08eb929d11",
+        "size": 9927994,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/cluster-render@2.0.71.tgz"
       }
     },
     {
       "id": "waze-on-cluster",
       "kind": "tool",
-      "version": "2.0.70",
+      "version": "2.0.71",
       "title": "Waze on cluster",
       "description": "Runs the full-view instrument cluster map, OEM turn/lane/trip cards, speed readout, and right-dial BC widget.",
       "mguHmi": [
@@ -163,7 +163,7 @@
       ],
       "requires": {
         "mgu-deploy": "0.7.17",
-        "cluster-render": "2.0.70"
+        "cluster-render": "2.0.71"
       },
       "uninstallable": true,
       "texts": {
@@ -297,24 +297,24 @@
         }
       },
       "artifact": {
-        "name": "waze-on-cluster@2.0.70.tgz",
-        "sha256": "a83ec32412f62cbdc11d4872037b8a59d05dc3629affeb8d786270a606f97f3c",
-        "size": 3987080,
-        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/waze-on-cluster@2.0.70.tgz"
+        "name": "waze-on-cluster@2.0.71.tgz",
+        "sha256": "5ba67a6bcccf6b495c81f0663b7a97a6ad671a11e82d689f75e14e08addec625",
+        "size": 3988242,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/waze-on-cluster@2.0.71.tgz"
       }
     },
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
       "build": "unit",
-      "version": "2.0.70",
+      "version": "2.0.71",
       "title": "Waze on cluster",
       "description": "Head-unit control app for FullView instrument cluster map, standard view, HUD cards, and card layout offsets.",
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "waze-on-cluster": "2.0.70"
+        "waze-on-cluster": "2.0.71"
       },
       "uninstallable": true,
       "icon": "robertn_waze_cluster.png",
@@ -450,10 +450,10 @@
         }
       },
       "artifact": {
-        "name": "robertn_waze_cluster@2.0.70.tgz",
-        "sha256": "96335103f38b37ac01e5b2739bbf9e07b941a74f2be5d1f3cd15530eb3d3d190",
-        "size": 108618,
-        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/robertn_waze_cluster@2.0.70.tgz"
+        "name": "robertn_waze_cluster@2.0.71.tgz",
+        "sha256": "4ec644308921408673263bf434b7e97b5cef32459b4b2a171608994f06bb2720",
+        "size": 108619,
+        "url": "https://raw.githubusercontent.com/daiyixiao/fullviewcluster/main/robertn_waze_cluster@2.0.71.tgz"
       }
     }
   ]
